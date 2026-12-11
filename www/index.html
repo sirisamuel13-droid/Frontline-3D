@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#111a17">
+<title>Frontline 3D</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game"></div>
+<div id="hud">
+  <div class="topbar"><div class="brand">FRONTLINE <b>3D</b></div><div id="mission">MISSION 01 · OUTPOST</div><div id="health">HEALTH <b>100</b></div></div>
+  <div class="center"><div id="crosshair">+</div><div id="notice"></div></div>
+  <div class="bottom">
+    <div class="stats"><span>ELIMINATIONS <b id="score">0</b></span><span>WAVE <b id="wave">1</b></span></div>
+    <div class="ammo"><b id="ammo">30</b><small>/ 120</small><span id="weapon">ASSAULT RIFLE</span></div>
+  </div>
+</div>
+<div id="menu" class="overlay">
+  <div class="panel">
+    <div class="eyebrow">TACTICAL COMBAT SIMULATION</div>
+    <h1>FRONTLINE <span>3D</span></h1>
+    <p>Deploy into hostile territory. Eliminate enemy forces and survive every wave.</p>
+    <label class="mission-picker" for="mapChoice">SELECT BATTLEFIELD<select id="mapChoice"><option value="OUTPOST">MISSION 01 · DESERT OUTPOST</option><option value="DESERT">MISSION 02 · DUST FRONT</option><option value="FOREST">MISSION 03 · DEEP FOREST</option></select></label>
+    <div class="brief"><span>01</span> 3D FPS COMBAT <span>02</span> THREE BATTLEFIELDS <span>03</span> ENEMY WAVES <span>04</span> TOUCH CONTROLS</div>
+    <button id="start">DEPLOY</button>
+    <small>Early development build · More content, weapons and missions are in development</small>
+  </div>
+</div>
+<div id="mobileControls">
+  <div id="stickArea"><div id="stick"></div></div>
+  <button id="fire">FIRE</button>
+  <button id="reload">RELOAD</button>
+</div>
+<div id="gameover" class="overlay hidden"><div class="panel"><div class="eyebrow">MISSION FAILED</div><h1>YOU ARE <span>DOWN</span></h1><p id="finalScore">Eliminations: 0</p><button id="restart">TRY AGAIN</button></div></div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
