@@ -1,0 +1,19 @@
+{
+  "name": "frontline-3d",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Mobile-first 3D first-person military action game with three battlefields",
+  "scripts": {
+    "build": "node -e \"console.log('Static game: no build step required')\"",
+    "android:add": "cap add android",
+    "android:sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
